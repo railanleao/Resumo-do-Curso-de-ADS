@@ -36,6 +36,7 @@ Semanas 7 e 8: testes de integração
 Pratique: transforme os três exercícios anteriores em testes automatizados.
 
 │ Plataforma  │ Conteúdo | Quando  │
+| ----------------- | ------------------------------- | ---------------------------------------- | :----------------------------------------: | 
 │ balta.io    │ Fundamentos dos Microsserviços (https://balta.io/cursos/fundamentos-microsservicos) (2h): transações distribuídas e retry                │ Semana  3│
 │ balta.io    │ Trabalhando com mensageria no .NET (https://balta.io/events/mensageria-dotnet-evento): RabbitMQ, Kafka e Azure                           │ Semana  5│
 │ Pluralsight │ Creating Background Services (https://www.pluralsight.com/courses/asp-dot-net-core-6-dot-net-6-creating-background-services): base do processo que envia o outbox │ Semana  5│
